@@ -1,6 +1,6 @@
-# BRUCE-CORE
+# Bruce001-Simple-Math
 
-BRUCE-CORE ist die Grundlage fuer einen deterministischen Wissens-Baukasten.
+Bruce001 Simple Math ist die Grundlage fuer einen deterministischen Wissens-Baukasten.
 
 Leitregeln:
 
@@ -231,3 +231,7 @@ python3 -m unittest discover -s tests -p 'test_*.py' -v
 - keine Datenbank
 - kein LLM-Core
 - keine automatische Umstellung der Standardpipeline auf Goal-Search-Routing
+
+# ?? MORE OF BRUCE ??
+# !! COMING SOON !!
+# --- \(*_*)/ ---
