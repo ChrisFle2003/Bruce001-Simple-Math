@@ -21,25 +21,6 @@ Dieses Repository enthaelt einen lauffaehigen deterministischen MVP:
 - append-only Traces inkl. Index (`traces/index.jsonl`)
 - Unit-/CLI-Tests unter `tests/`
 
-Release-Dokumentation:
-
-- [CHANGELOG](CHANGELOG.md)
-- [RELEASE_NOTES](RELEASE_NOTES.md)
-- [TASK_SPEC](docs/TASK_SPEC.md)
-- [LANGUAGE_ADAPTER](docs/LANGUAGE_ADAPTER.md)
-- [GOAL_SEARCH_SOLVER](docs/GOAL_SEARCH_SOLVER.md)
-- [RUNTIME_PIPELINE](docs/RUNTIME_PIPELINE.md)
-- [CLI_GOAL_SEARCH](docs/CLI_GOAL_SEARCH.md)
-- [ROADMAP](docs/ROADMAP.md)
-- [EPICS](docs/EPICS.md)
-- [BACKLOG](docs/BACKLOG.md)
-
-## Einstieg
-
-1. [CONCEPT](docs/CONCEPT.md) lesen
-2. [TECHNICAL_SPEC](docs/TECHNICAL_SPEC.md) lesen
-3. [TASKS](docs/TASKS.md) fuer die naechsten Schritte nutzen
-
 ## Minimaler CLI-Lauf
 
 ```bash
@@ -206,7 +187,6 @@ python3 -m unittest discover -s tests -p 'test_*.py' -v
 
 ## Struktur (aktuell)
 
-- `docs/` technische und konzeptionelle Spezifikationen
 - `modules/` versionierte Modul-Artefakte (inkl. Fixtures)
 - `examples/` Beispiel-Traces
 - `bruce/` laufender MVP-Core und CLI
