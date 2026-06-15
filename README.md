@@ -216,3 +216,14 @@ python3 -m unittest discover -s tests -p 'test_*.py' -v
 # !! COMING SOON !!
 
 #      ( °)>
+
+## License
+
+Copyright 2026 Christopher Flegel
+
+Licensed under the Apache License, Version 2.0.
+
+You may use, modify, and distribute this project under the terms of the Apache License 2.0.  
+This project is provided on an "AS IS" basis, without warranties or conditions of any kind.
+
+See the `LICENSE` file for details.
